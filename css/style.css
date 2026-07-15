@@ -649,7 +649,7 @@ footer {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  width:300px
+  width:400px
 }
 
 .autosave-label {
