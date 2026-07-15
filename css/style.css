@@ -649,7 +649,7 @@ footer {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  width:500px
+  width:300px
 }
 
 .autosave-label {
@@ -672,9 +672,9 @@ footer {
 }
 
 .autosave-status--on {
-  background-color:rgba(18, 93, 231, 0.94);
+  background-color:rgba(121, 117, 255, 0.94);
   color: rgb(255, 255, 255);
-  border: 1px solid rgba(18, 93, 231, 0.94);
+  border: 1px solid rgba(121, 117, 255, 0.94);
 }
 
 /* Toggle switch */
@@ -715,8 +715,8 @@ footer {
 }
 
 .autosave-toggle input:checked + .autosave-slider {
-  background: rgba(18, 93, 231, 0.94);
-  border-color: rgba(18, 93, 231, 0.94);
+  background: rgba(121, 117, 255, 0.94);
+  border-color: rgba(121, 117, 255, 0.94)
 }
 
 .autosave-toggle input:checked + .autosave-slider::before {
